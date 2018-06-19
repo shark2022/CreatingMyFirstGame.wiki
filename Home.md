@@ -1,0 +1,2 @@
+Welcome to the CreatingMyFirstGame wiki!
+This is the starting point of my game. Here I will build the line up, gather information from other users, and edit my game's storyline. Please feel free to give comments and criticism on my game. 
